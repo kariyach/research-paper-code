@@ -9,13 +9,3 @@ Each project folder contains the source files used to generate the analyses, fig
 
 For more information about my research projects, publications, and presentations, please visit my [academic website](https://kariyach.github.io).
 
-> [!NOTE]
-> Background information people should see, even when skimming.
-> [!TIP]
-> An optional shortcut or a better way to do something.
-> [!IMPORTANT]
-> Something people must know or do to succeed.
-> [!WARNING]
-> Something that needs attention right now to avoid problems.
-> [!CAUTION]
-> A risky action, like one that deletes data or can't be undone.
